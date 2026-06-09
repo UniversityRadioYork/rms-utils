@@ -1,0 +1,29 @@
+{
+    "manifest_version": 2,
+    "name": "RMS Utils",
+    "version": "0.1.0",
+    "description": "Utilities for Adam RMS",
+    "content_scripts": [
+        {
+            "matches": [
+                "*://dash.adam-rms.com/*"
+            ],
+            "js": [
+                "src/injector.js"
+            ]
+        }
+    ],
+    "permissions": [
+        "storage",
+        "webRequest",
+        "*://dash.adam-rms.com/*"
+    ],
+    "web_accessible_resources": [
+        "src/content.js"
+    ],
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "rms-utils@ury.org.uk"
+        }
+    }
+}
